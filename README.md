@@ -1,5 +1,9 @@
 # README #
 
+> **This fork is no longer updated.** [aqmt](https://github.com/henrist/aqmt) uses the
+> DualPI2 that is now part of Linux, see
+> [`schedulers/dualpi2`](https://github.com/henrist/aqmt/tree/master/schedulers/dualpi2).
+
 ### What is this repository for? ###
 
 sch_dualpi2: DualPI2 AQM module for Linux
